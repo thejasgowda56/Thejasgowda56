@@ -8,7 +8,7 @@ My interest in quantitative finance grew out of a question I kept coming back to
 
 ## What I’m studying
 
-I’m preparing for GATE 2027 in Statistics and Data Science & Artificial Intelligence. My current focus is probability, statistical inference and linear algebra. I’m also learning to use Python to test mathematical ideas through simulation.
+I’m preparing for GATE 2027 in Statistics and Data Science & Artificial Intelligence. My current focus is probability, Calculus, statistical inference and linear algebra. I’m also learning to use Python to test mathematical ideas through simulation.
 
 ## Questions I plan to explore
 
