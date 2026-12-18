@@ -2,7 +2,7 @@
 
 **Aspiring quantitative researcher** · Probability, statistics and market microstructure
 
-I’m a final-year B.Tech student in Computer Science and Engineering (Data Science) at Dayananda Sagar University in India. I expect to graduate in August 2027.
+I’m a final-year B.Tech student in Computer Science and Engineering (Data Science) at Dayananda Sagar University in India.
 
 My interest in quantitative finance grew out of a question I kept coming back to while following gold markets. **How can we tell whether a pattern in prices carries information or just looks convincing in hindsight?**
 
